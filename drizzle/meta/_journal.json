@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1782618543380,
+      "tag": "0000_absent_scarlet_witch",
+      "breakpoints": true
+    }
+  ]
+}
